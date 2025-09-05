@@ -1,0 +1,5 @@
+{
+  "name": "Print-on-Demand Trademark Checker",
+  "description": "An application to check for potential trademark infringements in a phrase for various print-on-demand products like T-shirts, hoodies, and mugs. It highlights single-word trademarks in yellow and multi-word trademarks in red to help creators assess risk.",
+  "requestFramePermissions": []
+}
